@@ -1,0 +1,22 @@
+# Node/Vite/Vue
+node_modules/
+dist/
+.env
+.env.*
+.DS_Store
+*.log
+.vscode/
+
+# OS
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+
+# npm
+package-lock.json
+
+# Others
+*.bak
+*.tmp
