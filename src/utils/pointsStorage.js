@@ -24,5 +24,5 @@ export function setPoints(n) {
 export function resetPoints() {
   try {
     localStorage.removeItem(KEY)
-  } catch (e) {}
+  } catch (e) { }
 }

@@ -6,8 +6,8 @@
 </template>
 
 <script>
-import MatchList from './components/MatchList.vue'
+import MatchList from "./components/MatchList.vue";
 export default {
-  components: { MatchList }
-}
+  components: { MatchList },
+};
 </script>
